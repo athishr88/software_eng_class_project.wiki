@@ -9,6 +9,8 @@
 
 ### Discussion
 - User stories discussed. At least one user story for each function.
+- Discussed Workflow Documentation, Future planning, Peer Review
+- Discussed feasibility of Teacher recommendation for student feature - Revisit the requirement for further versions
 
 ### Action items
 | Task | Owner |
