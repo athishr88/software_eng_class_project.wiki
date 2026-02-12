@@ -5,6 +5,7 @@
 - Athish
 - Braydon
 - Chip
+- Stella
 
 ## Agenda
 - Sprint 1 progress review
